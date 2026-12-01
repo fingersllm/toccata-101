@@ -1,23 +1,23 @@
 {
   "campaign": "real",
-  "clock_ms": 1796153215020,
+  "clock_ms": 1796153669316,
   "counted": [],
   "covenant_id": "2be2706a18302144f49323561c97d87a7af82b89f56f8df13855ed783f066300",
   "genesis_outpoint": "103224435f0f7b0d37562d82cd397c90dfd53381edde3a1c32ec597c6697053c:1",
   "goal_kas": 100000,
   "keeper": "0.1.0",
-  "last_block": "8c1cadfd5ba358f3fe4b171414f32b59e5c28bd8a0fda9ee1497d749f04aaa25",
+  "last_block": "15e75e88c5f8c6f16fcd4155896345f647eab777d80383ac5234a06ce7cc561b",
   "min_kas": 1000,
   "network": "mainnet",
   "payee": "kaspa:qzm4076ex5u0sqtu5uue67ccfhdttv40ceaf8r60yhz5ddgfag9pvmdf23927",
   "refund_date_ms": 1795996800000,
   "vault": {
-    "address": "kaspa:pputhzwzaukaep8ctje5sutkza0r37dljcw4lggfhp42s2flase6u9dgh5p6l",
+    "address": "kaspa:pr95x57r48efhk6rqnnyksf7zm5qfds0vsldsgykhxujejzkwn37yrq9amwpe",
     "count": 0,
-    "outpoint": "5a8ade87bc12e223e6f231990869c7270526076148593a164f2d0432470cb23e:0",
-    "phase": "OPEN",
+    "outpoint": "25830501bad8488e2a956fb645d36ae0b72cc5ed4d5bb7a9974a13abe1cde917:0",
+    "phase": "REFUNDING",
     "total_sompi": 0,
-    "value_sompi": 2000000000
+    "value_sompi": 100000000
   },
   "waiting": []
 }
